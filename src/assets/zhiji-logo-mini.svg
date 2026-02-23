@@ -1,0 +1,9 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mini_grad" x1="0" y1="0" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6756BD"/>
+      <stop offset="100%" stop-color="#4987FC"/>
+    </linearGradient>
+  </defs>
+  <text x="15" y="23" text-anchor="middle" font-family="'KaiTi','STKaiti','FangSong','STFangsong','SimSun','serif'" font-size="20" font-weight="bold" fill="url(#mini_grad)" letter-spacing="1">知</text>
+</svg>
